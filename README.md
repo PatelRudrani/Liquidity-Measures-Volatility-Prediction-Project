@@ -15,4 +15,4 @@ Daily OHLC data for 30 large-cap US equities and ETFs, alongside VIX index data,
 ## Implications
 The findings support microstructure theories of liquidity spirals, in line with Brunnermeier and Pedersen (2009), where liquidity withdrawal and rising volatility reinforce each other during stress. Because Roll and Corwin-Schultz spreads require only daily public data, they offer a practical, low-cost early-warning tool for risk managers, traders, and regulators monitoring systemic liquidity stress in real time.
 
-[View Full Paper]()
+[View Full Paper](https://github.com/PatelRudrani/Liquidity-Measures-Volatility-Prediction-Project/blob/c6f049b6c4e0113b79d285a2dd3e0bf9a75b3ab7/rudrani%20patel_research%20paper.pdf)
